@@ -1,0 +1,40 @@
+body{
+    margin:0;
+    padding:0;
+}
+
+ul{
+    list-style-type:None;
+    overflow:hidden;
+    margin:0;
+    padding:0;
+    background-color: #be1622;
+}
+#studentshop{
+    padding:20px;
+    color:white;
+}
+ul li{
+    float: left;
+    padding:10px;
+}
+
+ul li a{
+    
+    display: block;
+    color:white;
+    text-align:right;
+    padding:1.1rem 1.3rem;
+    margin-left:0px;
+    text-decoration:none;
+}
+.right{
+    float: right;
+}
+ul li a:hover {
+    background-color:#111111;
+
+}
+.logo{
+    width:7rem;
+}
