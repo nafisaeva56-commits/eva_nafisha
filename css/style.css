@@ -9,6 +9,9 @@ main{
     margin-right:auto;
     text-align:center;
 }
+#foot{
+    background-color:skyblue;
+}
 ul{
     list-style-type:None;
     overflow:hidden;
