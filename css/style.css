@@ -2,6 +2,7 @@ body{
     margin:0;
     padding:0;
 }
+/*center using div not the main CHANGES NEEDEDED*/
 main{
     display:block;
     margin-left:auto;
