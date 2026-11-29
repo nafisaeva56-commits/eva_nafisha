@@ -2,7 +2,12 @@ body{
     margin:0;
     padding:0;
 }
-
+main{
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+    text-align:center;
+}
 ul{
     list-style-type:None;
     overflow:hidden;
