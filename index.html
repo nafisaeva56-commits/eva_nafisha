@@ -1,3 +1,5 @@
+<!--Refinement of the idex file task: -->
+
 <!doctype html>
 
 <html lang="en">
@@ -10,56 +12,80 @@
     </head>
 
     <body>
-        <!-- All the html stuff will go here make sure the js script code linked right at end of the html codes
-         More stuff needs to be changed for higher grade but right now ill just add basic structuring to the webpage..-->
+        <header class="page-header">
+            <div class="header-container">
+                <div class="left-side">
+                    <img class="logo" src="assets/images/logo.png" alt="uclan university logo"/>
+                    <p class="nav-word">Student Shop</p> 
+                </div>
+            
+                <nav>
+                    <ul>
+                        <li class="right-side"><a href="index.html" target="_self">Home</a></li>
+                        <li class="right-side"><a href="products.html" target="_self">Products</a></li>
+                        <li class="right-side"><a href="cart.html" target="_self">Cart</a></li>
+                    </ul>
+                </nav>
+            </div>
 
-         <!--INCLUDE SECTIONS-->
-         <nav>
-            <ul>
-                <li class="left"><img src="assets/images/logo.png" class="logo"></li>
-                <li class="left" id="studentshop">Student Shop</li>
-                <li class="right"><a>Carts</a></li>
-                <li class="right"><a>Products</a></li>
-                <li class="right"><a>Home</a></li>
-            </ul>
+        </header>
+         
+         <main class="main-area">
+            <section class="paragraphs">
+                <h1 class="main-title">Welcome Students!</h1>
+                <div class="info-1">
+                    <p class="para-styling">Every student at The University of Lancashire is automatically a member of the Students' Union.
+                    We're here to make life better for students &#x2011; inspiring you to succeed and achieve your goals.</p>
+                </div>
+                <div class="info-2">
+                    <p class="para-styling">Everything you need to know about the University of Lancashire Students' Union starts here. Your 
+                        membership starts here.</p>
+                </div>
 
-         </nav>
-         <main>
-            <h1>
-                Where opporunity creates success
-            </h1>
-            <p>
-                Every student at The University of Central Lancashire is automatically a member of the Students' Union. 
-                We're here to make life better for students &#x2011; inspiring you to succeed and achieve your goals. 
-                Everything you need to know about UCLan Students' Union. Your membership starts here.
-            </p>
-            <h2>
-                Together
-            </h2>
-            <!--Changes are required here-->
-            <iframe src="https://www.youtube.com/embed/vzbO3x3OUJQ" 
-            title="youtube video player" width="600" height="400" 
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen></iframe>
-            <h2>
-                Join our global community
-            </h2>
-            <video src="assets/video/video.mp4" width="600" height="400" controls>
+                <figure class="vid-sec">
+                    <figcaption class="vid-cap">Together</figcaption>
+                    <div class="vid-container">
+                        <video controls>
+                            <source src="assets/video/video.mp4" type="video/mp4">
+                            Video not supported by the browser.
+                        </video>
+                    </div>
 
-            </video>
+                </figure>
+                <figure class="vid-sec">
+                    <figcaption class="vid-cap">Join our global community</figcaption>
+                    <div class="iframe-container">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/EI_lco-qdw8?si=FjCFDZSIFZqGs1SN" 
+                        title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;
+                         gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                        </iframe>
+                    </div>
+
+                </figure>
+
+            </section>
 
          </main>
          <footer>
-            <!--Footer will be developed later. It is still under development-->
-            <ul id="foot">
-                <li class="left" ><img src="assets/images/logo.png" class="logo"></li>
-                <li class="left" id="studentshop">Student Shop</li>
-                <li class="right"><a>Carts</a></li>
-                <li class="right"><a>Products</a></li>
-                <li class="right"><a>Home</a></li>
-            </ul>
-
-
+            <div class="foot">
+                <div class="link">
+                    <h2>links</h2>
+                    <a href="https://www.uclansu.co.uk/" target="_blank" rel="noopener noreferrer">Student's Union</a>
+                </div>
+                <div class="contact">
+                    <h2>Contact</h2>
+                    <p>Email: suinformation@uclan.ac.uk</p>
+                    <p>Phone: 01772 ******</p>
+                </div>
+                <div class="address">
+                    <h3>Location</h3>
+                    <p>University of Lancashire Students' Union</p>
+                    <p>Fylde Road, Preston, PR1 7BY</p>
+                    <p>Registered in England</p>
+                    <p>Company Number: 7623917</p>
+                    <p>Registered Charity Number: 1142616</p>
+                </div>
+            </div>
          </footer>
 
         <!--Code goes above-->
