@@ -32,12 +32,25 @@
          
          <main class="main-area">
             <section class="paragraphs">
-                <div class="filter-barW">
-                    <span>products &gt;</span>
-                    <a href="#tshirts">t-shirts</a>
-                    <a href="#hoodies">hoodies</a>
-                    <a href="#jumpers">jumpers</a>
+                <div class="discount-banner">
+                    <p class="discount-announce">Huge 73% OFF &#x2011; VINTAGE UCLAN JUMPERS FOR ONLY £7.99! </p>
                 </div>
+
+                <div class="filter-bar">
+                    <label for="filter">Show: </label>
+                    <select name="filter" id="filter">
+                        <option value="all">all</option>
+                        <option value="in-stock">in-stock</option>
+                        <option value="out-of-stock">out-of-stock</option>
+                        <option value="good-stock">good-stock</option>
+                        <option value="last-few">last-few</option>
+                        
+                    </select>
+                    <p id="filter-status">Showing: All Jumpers</p>
+                </div>
+                
+
+                <div id="product-placement"></div>
 
             </section>
 
@@ -65,7 +78,7 @@
          </footer>
 
         <!--Code goes above-->
-        <script src="js/index.js"></script>
+        <script src="manuscript.js"></script>
     </body>
     
 
