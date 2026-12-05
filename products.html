@@ -63,7 +63,7 @@
                 <!-- #cart-notice is a live region that dynamically keeps on updating cart status-->
                 
                 <p id="cart-notice" aria-live="polite"></p>
-
+                <!--manuscript.js dynamically injects product cards from the jumpers array into  #product-placement-->
                 <div id="product-placement"></div>
 
             </section>
@@ -95,8 +95,8 @@
             </div>
          </footer>
 
-        <!-- external java script (nav.js) handling mobile hamburger menu and the manuscript.js is handling the display of 
-         product in a card with product description-->
+        <!-- external java script (nav.js) handling mobile hamburger menu and the manuscript.js script displays the catalogue, 
+         applies stock filters, saves the viewed item to sessionStorage, and handles direct cart additions.-->
 
         <script src="js/nav.js"></script>
         <script src="js/manuscript.js"></script>

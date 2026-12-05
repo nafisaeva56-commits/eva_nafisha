@@ -37,7 +37,11 @@
         <!-- main page containing welcome paragraph and video -->
          <main class="main-area">
             <section class="paragraphs">
+                <!--.back-bar navigation control lets the user return to products.html to keep browsing-->
                 <div class="back-bar"><a href="products.html">&larr; Go back to Products</a></div>
+
+                <!--#cart dynamically displays stored localStorage cart items, discount code controls,
+                 item removal, and total calculations-->
                 
                 <div id="cart">
                     
@@ -74,6 +78,7 @@
 
         <!-- external java script handling mobile hamburger menu   -->
         <script src="js/nav.js"></script>
+        <!--this script updates localStorage for the shopping cart and calculates discounted totals.-->
         <script src="js/cart.js"></script>
     </body>
     

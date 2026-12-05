@@ -39,8 +39,9 @@
          
          <main class="main-area">
             <section class="paragraphs">
+                <!--#back-bar returns the user back to the product catalogue in products.html-->
                 <div class="back-bar"><a href="products.html">&larr; Go back to Products</a></div>
-                
+                <!--#showItem displays the selected jumper retrieved from sessionStorage using item.js-->
                 <div id="showItem">
                     <img id="item-img" src="empty" alt="empty">
                 
@@ -49,7 +50,9 @@
                     <p id="item-stock"></p>
                     <p id="item-desc"></p>
                     <p class="price"><span class="cross">£29.99</span> <strong id="item-price"></strong></p>
-                    
+
+                    <!--the button appends the jumper to localStorage, stays disabled when out of stock—while #cart-feedback announces updates.-->
+
                     <button type="button" id="add-to-cart-btn">Add to Cart</button>
                     <p id="cart-feedback" aria-live="polite"></p>
                     
@@ -86,6 +89,7 @@
 
         <!-- external java script handling mobile hamburger menu (nav.js) -->
         <script src="js/nav.js"></script>
+        <!--populates the item detail view from sessionStorage and manages adding items to localStorage-->
         <script src="js/item.js"></script>
     </body>
     
