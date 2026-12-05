@@ -1,9 +1,9 @@
-<!--Refinement of the idex file task: -->
 
 <!doctype html>
 
 <html lang="en">
     <head>
+        
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Product Page</title>
@@ -12,17 +12,19 @@
     </head>
 
     <body>
+        <!-- all web pages have this header with brand logo and responsive primary navigation due to the hamburger menu-->
         <header class="page-header">
             <div class="header-container">
                 <div class="left-side">
                     <img class="logo" src="assets/images/logo.png" alt="uclan university logo"/>
                     <p class="nav-word">Student Shop</p>
                 </div>
-
+                <!-- mobile navigation hamburger button controlled using nav.js -->
                 <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
                     &#9776;
                 </button>
-
+                
+                <!-- navigation menu where item.html  excluded as written in the brief -->
                 <nav aria-label="Main navigation">
                     <ul id="primary-nav" class="nav-list">
                         <li class="right-side"><a href="index.html" target="_self">Home</a></li>
@@ -32,12 +34,18 @@
                 </nav>
             </div>
         </header>
+        <!-- main page containing welcome paragraph and video -->
          
          <main class="main-area">
             <section class="paragraphs">
+                <!--this banner highlights the promotional jumper sale and discount offer-->
                 <div class="discount-banner">
                     <p class="discount-announce">Huge 73% OFF &#x2011; VINTAGE UCLAN JUMPERS FOR ONLY £7.99! </p>
                 </div>
+
+                <!--the filter-bar class is the div containing the dropdown and the 
+                id: #filter-status text control stock-level filtering and they are 
+                handled in manuscript.js-->
 
                 <div class="filter-bar">
                     <label for="filter">Show: </label>
@@ -51,6 +59,8 @@
                     </select>
                     <p id="filter-status">Showing: All Jumpers</p>
                 </div>
+
+                <!-- #cart-notice is a live region that dynamically keeps on updating cart status-->
                 
                 <p id="cart-notice" aria-live="polite"></p>
 
@@ -59,6 +69,7 @@
             </section>
 
          </main>
+         <!--  footer with external union and accessibility links, contact details, and address -->
          <footer>
             <div class="foot">
                 <div class="link">
@@ -84,7 +95,9 @@
             </div>
          </footer>
 
-        <!--Code goes above-->
+        <!-- external java script (nav.js) handling mobile hamburger menu and the manuscript.js is handling the display of 
+         product in a card with product description-->
+
         <script src="js/nav.js"></script>
         <script src="js/manuscript.js"></script>
     </body>

@@ -1,10 +1,10 @@
-<!--Refinement of the idex file task: -->
 
 <!doctype html>
 
 <html lang="en">
     <head>
         <meta charset="UTF-8">
+        <!-- ensures responsive scaling across desktop tablet and mobile viewports -->
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Uclan Homepage</title>
         <link rel="stylesheet" href="css/style.css">
@@ -12,6 +12,7 @@
     </head>
 
     <body>
+        <!-- all web pages have this header with brand logo and responsive primary navigation due to the hamburger menu-->
         <header class="page-header">
             <div class="header-container">
                 <div class="left-side">
@@ -19,9 +20,12 @@
                     <p class="nav-word">Student Shop</p>
                 </div>
 
+                <!-- mobile navigation hamburger button controlled using nav.js -->
+
                 <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
                     &#9776;
                 </button>
+                <!-- navigation menu where item.html  excluded as written in the brief -->
 
                 <nav aria-label="Main navigation">
                     <ul id="primary-nav" class="nav-list">
@@ -32,8 +36,9 @@
                 </nav>
             </div>
         </header>
-         
+         <!-- Main page containing welcome message and videos -->
          <main class="main-area">
+            <!--  overview of the Student Union and discounted jumper clearance -->
             <section class="paragraphs">
                 <h1 class="main-title">Welcome to the University of Lancashire Student Union Shop</h1>
                 <div class="info-1">
@@ -46,6 +51,7 @@
                     </p>
                     
                 </div>
+                <!-- promotional video from local folder with alternative text for unsupported browsers -->
 
                 <figure class="vid-sec">
                     <figcaption class="vid-cap">Together</figcaption>
@@ -57,6 +63,7 @@
                     </div>
 
                 </figure>
+                <!-- embedded YouTube video styled with a responsive 16:9 container -->
                 <figure class="vid-sec">
                     <figcaption class="vid-cap">Join our global community</figcaption>
                     <div class="iframe-container">
@@ -71,10 +78,12 @@
             </section>
 
          </main>
+         <!--  footer with external union and accessibility links, contact details, and address -->
          <footer>
             <div class="foot">
                 <div class="link">
                     <h2>links</h2>
+                    <!--rel="noopener noreferrer Keeps external links from redirecting the original tab -->
                     <a href="https://www.uclansu.co.uk/" target="_blank" rel="noopener noreferrer">Student's Union</a>
                     <a href="https://www.lancashire.ac.uk/" target="_blank" rel="noopener noreferrer">University of Lancashire</a>
                     <a href="https://www.w3.org/WAI/standards-guidelines/" target="_blank" rel="noopener noreferrer">Accessibility Guidelines</a>
@@ -95,6 +104,7 @@
                 </div>
             </div>
          </footer>
+         <!-- external java script handling mobile hamburger menu   -->
         <script src="js/nav.js"></script>
     </body>
     
