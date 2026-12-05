@@ -17,6 +17,8 @@ function createCardHTML(product, ind) {
     const productAvailability = product[3];
     const productImage = product[4];
     const productDesc = product[5];
+    const isOutOfStock = String(productAvailability).trim().toLowerCase() === "out-of-stock";
+    const disabledAttr = isOutOfStock ? " disabled" : "";
 
     return `<div class='product-card'>
         <div class='card'>
@@ -26,7 +28,7 @@ function createCardHTML(product, ind) {
             <p class='desc'>${productAvailability}</p>
             <p class='price'><span class="cross">£29.99</span> ${productPrice}</p>
             <button type='button' class='viewbtn' data-index='${ind}'>View Item</button>
-            <button type='button' class='buybtn' data-index='${ind}'>Buy</button>
+            <button type='button' class='buybtn' data-index='${ind}'${disabledAttr}>Buy</button>
         </div>
     </div>`;
 }
@@ -60,13 +62,39 @@ function dom_product_placement() {
         }
     });
 
+    const cartNoticeEl = document.getElementById("cart-notice");
+
     product_placement_el.addEventListener("click", (event) => {
         if (event.target.classList.contains("viewbtn")) {
             const index = event.target.getAttribute("data-index");
             const selectedJumper = jumpers[index];
+            if (!selectedJumper) return;
 
             sessionStorage.setItem("selectedJumper", JSON.stringify(selectedJumper));
             window.location.href = "item.html";
+        } else if (event.target.classList.contains("buybtn")) {
+            const index = Number(event.target.getAttribute("data-index"));
+            const selectedJumper = jumpers[index];
+            if (!selectedJumper) return;
+
+            const name = selectedJumper[0];
+            const color = selectedJumper[1];
+            const availability = selectedJumper[3];
+
+            if (availability === "out-of-stock") {
+                if (cartNoticeEl) {
+                    cartNoticeEl.textContent = `${name} (${color}) is out of stock and cannot be added to the cart.`;
+                }
+                return;
+            }
+
+            const cart = JSON.parse(localStorage.getItem("cart")) || [];
+            cart.push(selectedJumper);
+            localStorage.setItem("cart", JSON.stringify(cart));
+
+            if (cartNoticeEl) {
+                cartNoticeEl.textContent = `Added ${name} (${color}) to cart (${cart.length} item(s) in cart).`;
+            }
         }
     });
 }
@@ -74,11 +102,7 @@ function dom_product_placement() {
 
 
 
-
-
-
 dom_product_placement();
-
 
 
 
