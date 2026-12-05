@@ -1,5 +1,5 @@
 
-### University Of Lancashite - Student Shop
+### University Of Lancashire - Student Shop
 
 -------------------------------------------------------------------------------------------------------------------------------------------------
 -------------------------------------------------------------------------------------------------------------------------------------------------
@@ -28,7 +28,7 @@ Out-of-stock products display clear visual feedback and disabled action buttons 
 
 - **Cart and Item Selection constantly updating**
 
-  - Uses `sessionStorage` to pass the selected jumper from `product.html` to `item.html` for viewing more information about the jumper and in a larger font.
+  - Uses `sessionStorage` to pass the selected jumper from `products.html` to `item.html` for viewing more information about the jumper and in a larger font.
   - Uses `localStorage` to persist shopping cart items across page reloads and navigation.
 
 -------------------------------------------------------------------------------------------------------------------------------------------------
