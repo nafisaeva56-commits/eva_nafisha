@@ -27,8 +27,11 @@ function createCardHTML(product, ind) {
             <p class='desc'>${productDesc}</p>
             <p class='desc'>${productAvailability}</p>
             <p class='price'><span class="cross">£29.99</span> ${productPrice}</p>
-            <button type='button' class='viewbtn' data-index='${ind}'>View Item</button>
-            <button type='button' class='buybtn' data-index='${ind}'${disabledAttr}>Buy</button>
+            <div class="btn-cent">
+                <button type='button' class='viewbtn' data-index='${ind}'>View Item</button>
+                <button type='button' class='buybtn' data-index='${ind}'${disabledAttr}>Buy</button>
+            </div>
+            
         </div>
     </div>`;
 }

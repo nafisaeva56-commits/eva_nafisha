@@ -1,13 +1,21 @@
 * {
     box-sizing: border-box;
 }
-
-body {
+body,html{
+    height:100%;
     margin: 0;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     padding: 0;
     background: #ffff;
     font-family: georgia, verdana, arial, trebuchet;
     color: black;
+}
+main{
+    flex:1;
 }
 
 /* Header & Navigation */
@@ -91,6 +99,8 @@ body {
     background-color: #007FB0;
     border: 0.1rem solid #34516c;
 }
+
+
 
 /* Main Content */
 .main-area {
@@ -193,7 +203,13 @@ body {
     height: auto;
     display: block;
     margin: 0 auto 1rem auto;
+    border-bottom:0.15rem solid black;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
 }
+.jump-img:hover{
+    box-shadow: 0px 10px 4px rgba(0, 0, 0, 0.15);
+}
+
 
 #item-img {
     width: 100%;
@@ -202,6 +218,29 @@ body {
     display: block;
     margin: 1rem auto;
 }
+.viewbtn{
+    padding:0.5rem 0.75rem;
+    border-radius:0.2rem;
+    background:#007fb0;
+    color:white;
+    margin-bottom:0.5rem;
+}
+.btn-cent{
+    display:flex;
+    flex-direction:column;
+}
+
+#item-img{
+    margin:2rem auto;
+    border-bottom:0.1rem solid black;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+}
+#showItem{
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+    padding: 1rem 2rem;
+    margin:2rem auto;
+}
+
 
 /* Discounts, Back Bar & Cart */
 .cross {
@@ -223,6 +262,7 @@ body {
 }
 
 .back-bar a {
+    margin:2rem auto;
     text-decoration: none;
     color: black;
     border: 0.1rem solid black;
@@ -237,12 +277,38 @@ body {
     display: block;
 }
 
+.filter-bar{
+    display:block;
+    margin-left:0;
+    margin-right:auto;
+    text-align:left;
+}
+#filter{
+    text-align:center;
+    font-size:1rem;
+    padding:0.25em 0.0.5rem;
+}
+
+.cart-item{
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+    display:flex;
+    direction:column;
+    margin:2rem auto;
+}
+
+.remove-item-btn{
+    padding:0.5rem 1rem;
+    max-height:50px;
+    margin:auto 1rem;
+    
+}
+
 /* Footer */
 .foot {
     padding: 2rem;
     background: #F2BE1A;
     font-size: 0.75rem;
-    max-width: 1400px;
+    max-width: 1600px;
     margin: 0 auto;
     display: flex;
     justify-content: space-around;
@@ -260,11 +326,16 @@ body {
 .foot p {
     margin: 0.25rem 0;
 }
-
+.link{
+    display:flex;
+    flex-direction:column;
+}
 .link a {
     color: white;
     font-size: 1rem;
+    text-decoration:none;
 }
+
 
 #add-to-cart-btn {
     padding: 0.75rem 1.25rem;
@@ -293,7 +364,7 @@ body {
     box-shadow: none;
 }
 .buybtn {
-    padding: 0.35rem 0.75rem;
+    padding: 0.5rem 0.75rem;
     font-size: 0.9rem;
     background-color: #BE1622;
     color: #ffffff;
