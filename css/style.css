@@ -1,29 +1,38 @@
-* {
+/* Keep padding and borders included in element width */
+*, *::before, *::after {
     box-sizing: border-box;
 }
-body,html{
-    height:100%;
+
+/* Fill the viewport height and clear default browser margins */
+body, html {
+    height: 100%;
     margin: 0;
 }
+
+/* Stack sections vertically and keep the footer pushed to the bottom */
 body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
     padding: 0;
-    background: #ffff;
+    background: #ffffff;
     font-family: georgia, verdana, arial, trebuchet;
     color: black;
 }
-main{
-    flex:1;
+
+/* Let main grow to fill extra space above the footer */
+main {
+    flex: 1;
 }
 
 /* Header & Navigation */
+/* University of Lancashire red header bar */
 .page-header {
     background: #BE1622;
     width: 100%;
 }
 
+/* Center header content and spread logo and links apart */
 .header-container {
     max-width: 1440px;
     margin: 0 auto;
@@ -34,18 +43,21 @@ main{
     gap: 1rem;
 }
 
+/* Keep logo scaled cleanly without stretching */
 .logo {
     max-width: 10rem;
     height: auto;
     display: block;
 }
 
+/* Group logo and shop label on the left */
 .left-side {
     display: flex;
     align-items: center;
     gap: 2rem;
 }
 
+/* Shop title next to the logo */
 .nav-word {
     color: #fff;
     font-weight: bolder;
@@ -53,7 +65,7 @@ main{
     font-size: 1.1rem;
 }
 
-/* Hamburger button: hidden on desktop */
+/* Mobile menu button; hidden on desktop */
 .menu-toggle {
     display: none;
     background: transparent;
@@ -68,7 +80,7 @@ main{
     min-width: 44px;
 }
 
-/* Desktop horizontal navigation */
+/* Horizontal nav links on wider screens */
 .nav-list {
     list-style: none;
     margin: 0;
@@ -85,6 +97,7 @@ main{
     padding: 0;
 }
 
+/* Keep links tall enough (~44px) to tap easily on touchscreens */
 .nav-list li a {
     display: inline-flex;
     align-items: center;
@@ -95,18 +108,18 @@ main{
     border-radius: 0.25rem;
 }
 
+/* Highlight hovered nav link in brand blue */
 .nav-list li a:hover {
     background-color: #007FB0;
     border: 0.1rem solid #34516c;
 }
-
-
 
 /* Main Content */
 .main-area {
     padding: 1.25rem 1.5rem;
 }
 
+/* Center headings and intro copy */
 .paragraphs {
     width: 100%;
     max-width: 1100px;
@@ -117,8 +130,9 @@ main{
     text-align: center;
 }
 
+/* Main heading in Slate */
 .main-title {
-    color: #577A9B;
+    color: #577A98;
     text-align: center;
     font-size: 2.5rem;
     margin-bottom: 1.5rem;
@@ -131,6 +145,7 @@ main{
     text-align: center;
 }
 
+/* Intro block about the discounted jumpers */
 .info-2 {
     width: 100%;
     max-width: 1000px;
@@ -145,6 +160,7 @@ main{
 }
 
 /* Video & Embedded Media */
+/* Green section titles above the videos */
 .vid-cap {
     color: #339933;
     font-size: 2rem;
@@ -169,6 +185,7 @@ main{
     margin: 0 auto;
 }
 
+/* Make both local video and YouTube embed scale smoothly */
 .vid-container video,
 .iframe-container iframe {
     width: 100%;
@@ -177,11 +194,13 @@ main{
     display: block;
 }
 
+/* Keep embedded YouTube video at 16:9 */
 .iframe-container iframe {
     aspect-ratio: 16 / 9;
 }
 
 /* Product Grid, Cards & Item View */
+/* 3-column grid for cards injected by manuscript.js */
 #product-placement {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -203,50 +222,51 @@ main{
     height: auto;
     display: block;
     margin: 0 auto 1rem auto;
-    border-bottom:0.15rem solid black;
+    border-bottom: 0.15rem solid black;
     box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
 }
-.jump-img:hover{
+
+.jump-img:hover {
     box-shadow: 0px 10px 4px rgba(0, 0, 0, 0.15);
 }
-
 
 #item-img {
     width: 100%;
     max-width: 360px;
     height: auto;
     display: block;
-    margin: 1rem auto;
-}
-.viewbtn{
-    padding:0.5rem 0.75rem;
-    border-radius:0.2rem;
-    background:#007fb0;
-    color:white;
-    margin-bottom:0.5rem;
-}
-.btn-cent{
-    display:flex;
-    flex-direction:column;
-}
-
-#item-img{
-    margin:2rem auto;
-    border-bottom:0.1rem solid black;
+    margin: 2rem auto;
+    border-bottom: 0.1rem solid black;
     box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
 }
-#showItem{
+
+.viewbtn {
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.2rem;
+    background: #007fb0;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.btn-cent {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Selected jumper container on item.html */
+#showItem {
     box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
     padding: 1rem 2rem;
-    margin:2rem auto;
+    margin: 2rem auto;
 }
 
-
 /* Discounts, Back Bar & Cart */
+/* Cross out original price */
 .cross {
     text-decoration: line-through;
 }
 
+/* Gold promo banner at the top of products.html */
 .discount-banner {
     background: #F2BE1A;
     padding: 2rem 4rem;
@@ -262,7 +282,7 @@ main{
 }
 
 .back-bar a {
-    margin:2rem auto;
+    margin: 2rem auto;
     text-decoration: none;
     color: black;
     border: 0.1rem solid black;
@@ -277,34 +297,36 @@ main{
     display: block;
 }
 
-.filter-bar{
-    display:block;
-    margin-left:0;
-    margin-right:auto;
-    text-align:left;
-}
-#filter{
-    text-align:center;
-    font-size:1rem;
-    padding:0.25em 0.0.5rem;
+.filter-bar {
+    display: block;
+    margin-left: 0;
+    margin-right: auto;
+    text-align: left;
 }
 
-.cart-item{
+#filter {
+    text-align: center;
+    font-size: 1rem;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Cart item block rendered by cart.js */
+.cart-item {
     box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
-    display:flex;
-    direction:column;
-    justify-content:space-around;
-    margin:2rem auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 2rem auto;
 }
 
-.remove-item-btn{
-    padding:0.5rem 1rem;
-    max-height:50px;
-    margin:auto 1rem;
-    
+.remove-item-btn {
+    padding: 0.5rem 1rem;
+    max-height: 50px;
+    margin: auto 1rem;
 }
 
 /* Footer */
+/* Gold 3-column footer */
 .foot {
     padding: 2rem;
     background: #F2BE1A;
@@ -327,16 +349,17 @@ main{
 .foot p {
     margin: 0.25rem 0;
 }
-.link{
-    display:flex;
-    flex-direction:column;
+
+.link {
+    display: flex;
+    flex-direction: column;
 }
+
 .link a {
     color: white;
     font-size: 1rem;
-    text-decoration:none;
+    text-decoration: none;
 }
-
 
 #add-to-cart-btn {
     padding: 0.75rem 1.25rem;
@@ -355,6 +378,7 @@ main{
     border-color: #34516c;
 }
 
+/* Muted look when out of stock */
 #add-to-cart-btn:disabled,
 #add-to-cart-btn.is-disabled {
     background-color: #d3d7dc;
@@ -364,6 +388,7 @@ main{
     cursor: not-allowed;
     box-shadow: none;
 }
+
 .buybtn {
     padding: 0.5rem 0.75rem;
     font-size: 0.9rem;
@@ -374,6 +399,7 @@ main{
     cursor: pointer;
 }
 
+/* Block clicks on out-of-stock cards */
 .buybtn:disabled {
     background-color: #cccccc;
     color: #666666;
@@ -383,7 +409,7 @@ main{
     pointer-events: none;
 }
 
-/* Tablet breakpoint */
+/* Tablet layout */
 @media screen and (max-width: 900px) {
     #product-placement {
         grid-template-columns: repeat(2, 1fr);
@@ -395,13 +421,14 @@ main{
     }
 }
 
-/* Mobile breakpoint + hamburger menu */
+/* Mobile layout and menu toggle */
 @media screen and (max-width: 768px) {
     .header-container {
         position: relative;
         flex-wrap: wrap;
     }
 
+    /* Show hamburger button on small screens */
     .menu-toggle {
         display: inline-flex;
         align-items: center;
@@ -412,6 +439,7 @@ main{
         width: 100%;
     }
 
+    /* Hide menu until opened with nav.js */
     .nav-list {
         display: none;
         flex-direction: column;
@@ -445,10 +473,12 @@ main{
         font-size: 1.35rem;
     }
 
+    /* Single column on narrow screens */
     #product-placement {
         grid-template-columns: 1fr;
     }
 
+    /* Stack footer sections vertically on mobile */
     .foot {
         flex-direction: column;
         gap: 1.5rem;

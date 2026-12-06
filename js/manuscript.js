@@ -1,3 +1,4 @@
+// Jumper data: [name, color, clearancePrice, stockStatus, imagePath, description]
 const jumpers = [
 ['Legacy Jumper','Red','£7.99','good-stock','assets/images/jumpers/jumper1.jpg','Perfect for those graduating this year. Get a bargain whilst we have the stock.'],
 ['Legacy Jumper','Green','£7.99','last-few','assets/images/jumpers/jumper2.jpg','Limited stock. Grab these nostalgic items before they make their way onto eBay.'],
@@ -10,6 +11,7 @@ const jumpers = [
 ['Legacy Jumper','Burgundy','£7.99','last-few','assets/images/jumpers/jumper9.jpg','Limited stock. Grab these nostalgic items before they make their way onto eBay.'],
 ];
 
+// Build HTML markup for a single jumper card and disable Buy when sold out
 function createCardHTML(product, ind) {
     const productName = product[0];
     const productColor = product[1];
@@ -36,17 +38,20 @@ function createCardHTML(product, ind) {
     </div>`;
 }
 
+// Render cards, handle stock filtering, and wire up detail/cart actions
 function dom_product_placement() {
     const product_placement_el = document.getElementById("product-placement");
     if (!product_placement_el) return;
     const filterEl = document.getElementById("filter");
     const filter_statusEl = document.getElementById("filter-status");
 
+    // Render all jumpers initially on page load
     product_placement_el.innerHTML = "";
     for (let i = 0; i < jumpers.length; i++) {
         product_placement_el.innerHTML += createCardHTML(jumpers[i], i);
     }
 
+    // Re-render matching cards whenever the stock filter dropdown changes
     filterEl.addEventListener('change', (event) => {
         product_placement_el.innerHTML = "";
         const selected_val = event.target.value;
@@ -67,7 +72,9 @@ function dom_product_placement() {
 
     const cartNoticeEl = document.getElementById("cart-notice");
 
+    // Handle View Item and Buy clicks via event delegation
     product_placement_el.addEventListener("click", (event) => {
+        // Save chosen jumper to sessionStorage before navigating to item.html
         if (event.target.classList.contains("viewbtn")) {
             const index = event.target.getAttribute("data-index");
             const selectedJumper = jumpers[index];
@@ -84,6 +91,7 @@ function dom_product_placement() {
             const color = selectedJumper[1];
             const availability = selectedJumper[3];
 
+            // Guard against adding sold-out items to the cart
             if (availability === "out-of-stock") {
                 if (cartNoticeEl) {
                     cartNoticeEl.textContent = `${name} (${color}) is out of stock and cannot be added to the cart.`;
@@ -91,6 +99,7 @@ function dom_product_placement() {
                 return;
             }
 
+            // Append item to localStorage cart and show live status feedback
             const cart = JSON.parse(localStorage.getItem("cart")) || [];
             cart.push(selectedJumper);
             localStorage.setItem("cart", JSON.stringify(cart));
@@ -102,11 +111,8 @@ function dom_product_placement() {
     });
 }
 
-
-
-
+// Run product placement once the script loads
 dom_product_placement();
-
 
 
 
