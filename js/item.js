@@ -51,6 +51,7 @@ if (!savedItem) {
             localStorage.setItem("cart", JSON.stringify(existingCart));
 
             feedbackEl.textContent = `Added ${name} (${color}) to your cart!`;
+            alert(`Added ${name} (${color}) to cart.`);
         });
     }
 }

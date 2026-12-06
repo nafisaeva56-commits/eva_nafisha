@@ -95,6 +95,7 @@ function dom_product_placement() {
             if (availability === "out-of-stock") {
                 if (cartNoticeEl) {
                     cartNoticeEl.textContent = `${name} (${color}) is out of stock and cannot be added to the cart.`;
+
                 }
                 return;
             }
@@ -106,6 +107,7 @@ function dom_product_placement() {
 
             if (cartNoticeEl) {
                 cartNoticeEl.textContent = `Added ${name} (${color}) to cart (${cart.length} item(s) in cart).`;
+                alert(`Added ${name} (${color}) to cart (${cart.length} item(s) in cart).`);
             }
         }
     });

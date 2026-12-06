@@ -82,7 +82,6 @@ function renderCart() {
             <p class="cart-subtotal">Subtotal: <strong>£${subtotal.toFixed(2)}</strong></p>
             ${discountRate > 0 ? `<p class="cart-discount">Discount (${Math.round(discountRate * 100)}%): <strong>-£${discountAmount.toFixed(2)}</strong></p>` : ""}
             <p class="cart-total">Total: <strong>£${finalTotal.toFixed(2)}</strong></p>
-
             <button type="button" id="clear-cart-btn">Empty Cart</button>
         </div>
     `;
@@ -104,6 +103,7 @@ if (cartContainer) {
         if (event.target.id === "clear-cart-btn") {
             localStorage.removeItem("cart");
             discountRate = 0;
+            alert(`The cart is emptied`);
             renderCart();
         }
 
