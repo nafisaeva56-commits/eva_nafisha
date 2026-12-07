@@ -1,13 +1,11 @@
 
-### University Of Lancashire - Student Shop ###
+### University Of Lancashire - Student Shop 
+---
 
--------------------------------------------------------------------------------------------------------------------------------------------------
--------------------------------------------------------------------------------------------------------------------------------------------------
 It is a front-end static e-commerce web application which was built using HTML5 , css3, and javascript. It was designed for University of Lancashire Student Shop. This site lets students look through vintage Jumpers and filter by the current state of the stock and lets the 
 user view individual items details and manage a persistent and an updating shopping cart without external framework or libraries. 
--------------------------------------------------------------------------------------------------------------------------------------------------
--------------------------------------------------------------------------------------------------------------------------------------------------
 
+---
 ## Features of the website
 
 - **Multi page layout with responsive design features** 
@@ -31,8 +29,8 @@ Out-of-stock products display clear visual feedback and disabled action buttons 
   - Uses `sessionStorage` to pass the selected jumper from `products.html` to `item.html` for viewing more information about the jumper and in a larger font.
   - Uses `localStorage` to persist shopping cart items across page reloads and navigation.
 
--------------------------------------------------------------------------------------------------------------------------------------------------
--------------------------------------------------------------------------------------------------------------------------------------------------
+---
+---
 
 ## Project Structure
 
