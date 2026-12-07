@@ -32,6 +32,34 @@ Out-of-stock products display clear visual feedback and disabled action buttons 
 ---
 ---
 
+## Unresolved Error or Validation
+
+- **W3C HTML & CSS Validation:** All four HTML files, `index.html`, `products.html`, `item.html`, `cart.html` and `css/style.css` were checked using the W3C Markup and CSS Validation Services.
+
+- **Known Limitations:**
+  - item quantity adjustment controls are not implemented in `cart.js`, they can be removed on individual basis.
+
+---
+
+## Repository & Version Control
+
+- **GitHub Repository:** `https://github.com/nafisaeva56-commits/eva_nafisha`
+- **Viewing the Repo:** Follow the link above to check the commit history, file changes, and project structure. 
+
+---
+
+## Wider Reading & Accessibility
+
+- **Guidance Consulted:**
+  - W3C Web Accessibility Initiative (WAI) Standards & Guidelines (`https://www.w3.org/WAI/standards-guidelines/`)
+  - W3Schools HTML Accessibility Guide (`https://www.w3schools.com/html/html_accessibility.asp`)
+  - Make a README (`https://www.makeareadme.com/`)
+  
+- **Implementation Highlights:**
+  - Semantic HTML5 landmarks (`<header>`, `<nav>`, `<main>`, `<section>`, `<figure>`, `<figcaption>`, `<footer>`) and descriptive image `alt` attributes.
+  - ARIA attributes (`aria-label`, `aria-expanded`, `aria-controls`, `aria-live="polite"`) for assistive technology feedback.
+  - Minimum `44px` touch target sizing on navigation controls and `rel="noopener noreferrer"` on external footer links.
+
 ## Project Structure
 
 ```text
