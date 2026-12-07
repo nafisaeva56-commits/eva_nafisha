@@ -36,26 +36,26 @@ Out-of-stock products display clear visual feedback and disabled action buttons 
 
 ## Project Structure
 
-
+```text
 eva-nafisha/                                # This is the root folder where all the html, css, js files are located
 ├── index.html                              # This is the welcome page
-├── products.html                           # The jumpers are displayed in the cards with the price, description and image 
+├── products.html                           # The jumpers are displayed in the cards with the price, description and image
 ├── item.html                               # Displays the item when `view button` is clicked products.html -> item.html (using session storage)
 ├── cart.html                               # It has the collections of all the items added to the cart (using local storage)
 ├── css/                                    # This is the folder containing css file
-│   └── style.css                           # This is the css file and contains all the responsive styling used in the 5 webpages in it. 
+│   └── style.css                            # This is the css file and contains all the responsive styling used in the 5 webpages in it.
 ├── js/                                     # This is the javascript folder containing all the javascript files
 │   ├── nav.js                              # This js file is used to make the webpages into hamburger menu when the size is less than 900px
 │   ├── manuscript.js                       # This js file is used for product dataset, card rendering, filtering, and quick-add logic
 │   ├── item.js                             # Item detail page displaying and stock-aware Add to Cart handling
 │   └── cart.js                             # cart rendering, item removal, and total calculations
 └── assets/                                 # folder containing image folder, logo and video folder
-    └── images/                             # Image folder
-    |    └── jumpers/                       # Jumper folder
-    |    |    └──jumper1 to jumper9         # Product image (jumper1.jpg – jumper9.jpg)
-    |    └── logo.png                       # Logo of Uclan university
-    └── video/                              # Folder containining the video displayed in homepage in mp4 and iframe link
-    |    └── iframe_llink.url/              # iframe link
-    |    └── video.mp4/                     # video in mp4
+    ├── images/                             # Image folder
+    │   ├── jumpers/                        # Jumper folder
+    │   │   └── jumper1 to jumper9           # Product image (jumper1.jpg – jumper9.jpg)
+    │   └── logo.png                        # Logo of Uclan university
+    ├── video/                              # Folder containining the video displayed in homepage in mp4 and iframe link
+    │   ├── iframe_llink.url/                # iframe link
+    │   └── video.mp4/                      # video in mp4
     └── product-array.html                  # Data set containing information about jumpers' price, description, color
-
+```
