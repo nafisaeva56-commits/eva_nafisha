@@ -97,7 +97,7 @@ main {
     padding: 0;
 }
 
-/* Keep links tall enough (~44px) to tap easily on touchscreens */
+/* Keep links tall enough (44px) to tap easily on touchscreens */
 .nav-list li a {
     display: inline-flex;
     align-items: center;
